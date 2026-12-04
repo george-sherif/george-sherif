@@ -1,7 +1,9 @@
-Hi, I'm George Sherif.
+### George Sherif
 
-2nd-year ICT student at New Cairo Technological University (NCTU), focusing on Flutter & Dart and C++ problem solving.
+Second-year ICT undergraduate at New Cairo Technological University (NCTU).
+Focused on mobile development with Flutter & Dart and problem solving in C++.
 
-- Stack: Flutter, Dart, C++, Java, SQL, Git
-- LinkedIn: https://www.linkedin.com/in/george--sherif
-- Email: shergeorge693@gmail.com
+- **Languages:** C++, Java, Dart, Python, C, SQL
+- **Areas:** Flutter, Object-Oriented Programming, Relational Databases (Oracle SQL)
+- **LinkedIn:** [linkedin.com/in/george--sherif](https://www.linkedin.com/in/george--sherif)
+- **Email:** shergeorge693@gmail.com
